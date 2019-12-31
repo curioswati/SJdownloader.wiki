@@ -1,0 +1,1 @@
+Please refer [here](https://github.com/curioswati-zz/SJdownloader/wiki)
